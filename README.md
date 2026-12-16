@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Somy Paldaya 👋</h1>
-  <p><strong>Computer Science & Engineering Undergrad | Full-Stack Web & AI Automation Builder</strong></p>
+  <p><strong>Artificial Intelligence & Data Science Engineering Undergrad | AI & ML , Full-Stack Web & AI Automation Builder</strong></p>
 </div>
 
 ---
