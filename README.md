@@ -32,7 +32,6 @@
 | **[EcoSort AI](https://github.com/somy-hub)** | AI-based waste segregation & carbon footprint analyzer web app | Python, TensorFlow, HTML/CSS/JS, SQL |
 | **[Autonomous Android Agent](https://github.com/somy-hub)** | Voice-enabled on-device assistant powered by Gemini API & Android Accessibility Services | Python, Gemini API, Android |
 | **[careerforge-ai](https://github.com/somy-hub/careerforge-ai)** | careerforge-ai repository | Software Project |
-
 | **[github_publisher](https://github.com/somy-hub/github_publisher)** | An AI-powered CLI tool that analyzes codebases with Gemini to generate documentation and publish to GitHub. | Python, Google Gemini API, Git, GitHub CLI |
 <!-- AUTO-PROJECTS-END -->
 
